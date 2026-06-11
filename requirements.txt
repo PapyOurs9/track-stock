@@ -1,0 +1,31 @@
+# ============================================================
+# MarketAgent V1.1 — Python Dependencies
+# ============================================================
+
+# Market data
+yfinance==0.2.40          # STOCK + ETF OHLCV and fundamentals only
+requests==2.31.0          # CoinGecko API + Telegram HTTP API
+
+# Technical analysis
+pandas==2.2.3
+numpy==2.1
+ta==0.11.0                # RSI, EMA, MACD, ATR
+
+# Database — SQLAlchemy pool (replaces raw pyodbc connections)
+SQLAlchemy==2.0.30
+pyodbc==5.1.0             # SQL Server ODBC driver (used by SQLAlchemy)
+
+# Scheduling
+APScheduler==3.10.4
+
+# Windows Service
+pywin32==311
+
+# Utilities
+python-dotenv==1.0.1
+loguru==0.7.2
+pydantic==2.7.1
+
+# NOTE: python-telegram-bot is removed.
+# Telegram is called via requests.post() directly (telegram_sender.py).
+# This removes the asyncio dependency and event-loop risk in threaded contexts.

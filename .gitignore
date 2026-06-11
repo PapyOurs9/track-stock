@@ -1,0 +1,27 @@
+# Virtual environment
+.venv/
+.pkgs/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Database files
+*.db
+*.bak
+
+# Logs
+logs/
+*.log
+
+# Environment variables — NEVER commit
+.env
+
+# Backup folder
+backup/
+
+# IDE
+.vscode/
+.idea/
